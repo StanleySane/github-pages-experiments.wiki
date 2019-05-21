@@ -1,0 +1,1 @@
+Silly footer to [go home](https://github.com/StanleySane/github-pages-experiments/wiki/Home)
